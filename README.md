@@ -5,7 +5,6 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on VLSI cources.
-- 🌱 I’m currently learning basics of VLSI.
-- 🤔  VLSI design and digital circuits.
+-  I'm a Electronics Engineer. 
+   I'm currently working on improving my skills in VLSI domain.
 --> You can reach me through linkedin.
